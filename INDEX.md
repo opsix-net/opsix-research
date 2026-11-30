@@ -34,3 +34,4 @@
 | 2026-11-24 | [A Small P-Value Is Not the Whole Result](articles/2026-11-24-small-p-value-not-whole-result.md) | asset pipelines and storage engineering | <!-- publication:2026-11-24 -->
 | 2026-11-25 | [When a Volatility Forecast Is Not a Tail Forecast](articles/2026-11-25-when-volatility-forecast-is-not-tail-forecast.md) | scientific computing and engineering | <!-- publication:2026-11-25 -->
 | 2026-11-26 | [From Market Data to Reproducible Analysis](articles/2026-11-26-market-data-analysis-reproducible-workflows.md) | build systems and workflow orchestration | <!-- publication:2026-11-26 -->
+| 2026-11-30 | [Small Arrays, Big Questions: Practical Statistics for Time-Series Data](articles/2026-11-30-practical-statistics-time-series-arrays.md) | observability and reliability engineering | <!-- publication:2026-11-30 -->
