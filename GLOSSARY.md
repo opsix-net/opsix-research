@@ -1313,3 +1313,46 @@ The arithmetic mean of a fixed number of recent observations. Its window counts 
 ### Implied volatility
 
 A volatility value inferred by finding the input to an option-pricing model that matches an observed option price. It depends on model and market inputs, and is not identical to subsequently realized volatility.
+
+
+<!-- publication:2026-11-30 -->
+
+## 2026-11-30
+
+Source note: [2026-11-30](articles/2026-11-30-practical-statistics-time-series-arrays.md).
+
+### Mean
+
+The arithmetic average, found by adding observations and dividing by their count. It uses every value, so unusually large or small observations can move it substantially. The mean describes a dataset; it does not necessarily represent a typical future observation.
+
+### Median
+
+The middle value after observations are sorted, or the midpoint of the two central values when there is an even number of observations. It is less sensitive than the mean to extreme values, though it does not describe all aspects of a distribution.
+
+### Variance
+
+The average squared deviation from a mean under a population convention, or an adjusted estimate under a sample convention. Because deviations are squared, variance is expressed in squared units. State the divisor convention, such as NumPy's `ddof` setting, when reporting it.
+
+### Standard deviation
+
+The square root of variance, expressed in the same units as the observations. It summarizes spread around the mean. In financial examples it is often called volatility, but the value alone does not describe timing, tail behavior, or future risk.
+
+### Skewness
+
+A measure of distribution asymmetry. Its interpretation depends on the data and calculation convention; a negative value commonly indicates a longer or more influential left side. A sample estimate is not proof of the shape of the underlying process.
+
+### Kurtosis
+
+A measure related to distribution tail weight and concentration, with conventions that may report ordinary or excess kurtosis. Software options affect results. A positive value should not be treated on its own as a reliable forecast of extreme events.
+
+### Covariance
+
+A measure of how two variables vary together. Its sign indicates the direction of their observed joint movement, while its magnitude depends on both variables' units and scales. Paired observations must be aligned meaningfully before calculating it.
+
+### Correlation
+
+A standardized measure of linear association between paired variables, ranging from -1 to 1 when defined. It helps compare association across differently scaled quantities, but it does not establish causation or capture every nonlinear relationship.
+
+### Rolling statistic
+
+A statistic recalculated over successive subsets of a time-ordered series, such as a moving average over each complete five-observation window. Window size controls the balance between responsiveness and smoothing, and valid windows produce fewer outputs than input observations.
