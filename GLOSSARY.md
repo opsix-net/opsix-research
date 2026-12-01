@@ -1356,3 +1356,38 @@ A standardized measure of linear association between paired variables, ranging f
 ### Rolling statistic
 
 A statistic recalculated over successive subsets of a time-ordered series, such as a moving average over each complete five-observation window. Window size controls the balance between responsiveness and smoothing, and valid windows produce fewer outputs than input observations.
+
+
+<!-- publication:2026-12-01 -->
+
+## 2026-12-01
+
+Source note: [2026-12-01](articles/2026-12-01-from-kpi-numbers-to-trustworthy-decisions.md).
+
+### Key performance indicator (KPI)
+
+A defined measure selected because it helps assess progress toward an important objective or informs a decision. A KPI needs a specified population, period, unit, and calculation; a number does not become useful merely because it appears on a dashboard.
+
+### Metric
+
+A quantitative or categorical measure used to describe an observed process, outcome, or state. A metric may be useful for exploration without being a KPI, which is more directly connected to an objective or decision.
+
+### Operational measure
+
+A measure of activity or process performance, such as support response time or production throughput. Operational measures can help teams investigate business outcomes, but movement in one measure does not by itself prove it caused movement in another.
+
+### Financial measure
+
+A measure describing financial performance or position, such as revenue, margin, or acquisition cost. Its interpretation depends on accounting definitions, time period, currency, and the population included in the calculation.
+
+### Data quality
+
+The degree to which data is suitable for its intended use. Relevant dimensions include completeness, consistency, valid structure, and correct meaning. A basic profile can reveal some issues, but domain rules and source knowledge are still needed.
+
+### Descriptive statistics
+
+Summaries that describe observed data, such as count, minimum, maximum, and mean. They do not, by themselves, establish statistical significance, representativeness, prediction quality, or causal effects.
+
+### Metric definition
+
+The documented rules that determine what a measure includes and how it is calculated. A robust definition states the population, unit, period, formula, exclusions, and relevant data sources so that results can be reproduced and compared fairly.
