@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "article": "articles/2026-12-02-automation-respects-order-of-work.md",
+  "terms": [
+    {
+      "term": "Dependency",
+      "definition": "A relationship in which one task must be completed before another can proceed. In a graph representation, the prerequisite is connected to the task that relies on it, though input formats may list prerequisites under each task."
+    },
+    {
+      "term": "Directed graph",
+      "definition": "A set of nodes connected by edges that have a direction. For workflow modeling, nodes represent tasks and directed edges represent prerequisite relationships, allowing the graph to distinguish a task's inputs from its downstream work."
+    },
+    {
+      "term": "Directed acyclic graph (DAG)",
+      "definition": "A directed graph with no directed path that loops back to its starting node. A DAG can represent consistent ordering constraints, although it does not by itself define how tasks run, recover from failure, or use resources."
+    },
+    {
+      "term": "Topological order",
+      "definition": "A sequence of graph nodes in which every prerequisite appears before the node that depends on it. A directed graph has such an order exactly when it is acyclic; the order may not be unique."
+    },
+    {
+      "term": "Cycle",
+      "definition": "A directed path that returns to a node already visited, creating circular prerequisites. Tasks in a cycle cannot all be placed in a valid topological order because each ultimately waits for another task in the same loop."
+    },
+    {
+      "term": "Kahn's algorithm",
+      "definition": "A topological-sorting method that repeatedly selects nodes with no remaining prerequisites, emits them, and releases their dependents. If nodes remain when no more are ready, the graph contains a cycle or nodes blocked downstream of one."
+    },
+    {
+      "term": "Ready queue",
+      "definition": "A collection of tasks whose prerequisites have all been satisfied according to the graph. A workflow can choose any ready task if it needs only a valid order, or apply a tie-breaking policy such as lexicographic order for repeatable results."
+    },
+    {
+      "term": "Deterministic ordering",
+      "definition": "A repeatable choice of output order for the same input and selection rules. Determinism makes results easier to compare and test, but a tie-breaker such as alphabetical order does not imply that one task is more important than another."
+    },
+    {
+      "term": "Blocked node",
+      "definition": "A node that could not be emitted by the ordering algorithm. It may lie directly in a cycle or depend on a node that is in one, so a blocked-node list should not automatically be interpreted as an exact list of cycle members."
+    },
+    {
+      "term": "Workflow orchestration",
+      "definition": "The broader coordination of task execution, including concerns such as when tasks run, how failures are handled, and how outputs are tracked. Computing a topological order supports orchestration but does not perform those responsibilities on its own."
+    }
+  ]
+}

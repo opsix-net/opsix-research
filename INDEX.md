@@ -36,3 +36,4 @@
 | 2026-11-26 | [From Market Data to Reproducible Analysis](articles/2026-11-26-market-data-analysis-reproducible-workflows.md) | build systems and workflow orchestration | <!-- publication:2026-11-26 -->
 | 2026-11-30 | [Small Arrays, Big Questions: Practical Statistics for Time-Series Data](articles/2026-11-30-practical-statistics-time-series-arrays.md) | observability and reliability engineering | <!-- publication:2026-11-30 -->
 | 2026-12-01 | [From KPI Numbers to Trustworthy Decisions](articles/2026-12-01-from-kpi-numbers-to-trustworthy-decisions.md) | analytics and data quality | <!-- publication:2026-12-01 -->
+| 2026-12-02 | [Automation That Respects the Order of Work](articles/2026-12-02-automation-respects-order-of-work.md) | build systems and workflow orchestration | <!-- publication:2026-12-02 -->
