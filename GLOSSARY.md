@@ -1391,3 +1391,30 @@ Summaries that describe observed data, such as count, minimum, maximum, and mean
 ### Metric definition
 
 The documented rules that determine what a measure includes and how it is calculated. A robust definition states the population, unit, period, formula, exclusions, and relevant data sources so that results can be reproduced and compared fairly.
+
+
+<!-- publication:2026-12-02 -->
+
+## 2026-12-02
+
+Source note: [2026-12-02](articles/2026-12-02-automation-respects-order-of-work.md).
+
+### Dependency
+
+A relationship in which one task must be completed before another can proceed. In a graph representation, the prerequisite is connected to the task that relies on it, though input formats may list prerequisites under each task.
+
+### Directed graph
+
+A set of nodes connected by edges that have a direction. For workflow modeling, nodes represent tasks and directed edges represent prerequisite relationships, allowing the graph to distinguish a task's inputs from its downstream work.
+
+### Kahn's algorithm
+
+A topological-sorting method that repeatedly selects nodes with no remaining prerequisites, emits them, and releases their dependents. If nodes remain when no more are ready, the graph contains a cycle or nodes blocked downstream of one.
+
+### Ready queue
+
+A collection of tasks whose prerequisites have all been satisfied according to the graph. A workflow can choose any ready task if it needs only a valid order, or apply a tie-breaking policy such as lexicographic order for repeatable results.
+
+### Blocked node
+
+A node that could not be emitted by the ordering algorithm. It may lie directly in a cycle or depend on a node that is in one, so a blocked-node list should not automatically be interpreted as an exact list of cycle members.
