@@ -1418,3 +1418,50 @@ A collection of tasks whose prerequisites have all been satisfied according to t
 ### Blocked node
 
 A node that could not be emitted by the ordering algorithm. It may lie directly in a cycle or depend on a node that is in one, so a blocked-node list should not automatically be interpreted as an exact list of cycle members.
+
+
+<!-- publication:2026-12-28 -->
+
+## 2026-12-28
+
+Source note: [2026-12-28](articles/2026-12-28-when-an-audit-queue-has-blind-spots.md).
+
+### Audit starvation
+
+A condition in which a limited review process gives too little attention to one or more kinds of violations. Aggregate detection can look acceptable while a specific category is rarely selected for human inspection.
+
+### Audit budget
+
+The number or share of decisions that humans can inspect in a given period. Comparing policies at the same budget helps separate allocation quality from simply reviewing more cases.
+
+### Violation type
+
+A labeled category describing how an action breaks an instruction or requirement. Type-specific reporting matters because aggregate recall can hide very different performance across categories.
+
+### Monitor score
+
+A numeric or ordered signal produced by an automated monitor for a decision. It can help prioritize review, but it is not automatically a calibrated probability or a verified judgment.
+
+### Likelihood ratio
+
+A ratio comparing how likely an observed score is under two alternative conditions, such as violation versus non-violation. Ranking by the true ratio has an aggregate optimality claim under the distribution and objective described in the paper abstract.
+
+### Overall recall
+
+The share of all labeled violations that a policy catches. When violation categories are pooled, common or easy categories can dominate this rate and conceal low recall for another type.
+
+### Worst-type recall
+
+The lowest recall across the violation types being evaluated. It highlights the least-served category, but should be interpreted with its sample count because rare types can yield noisy estimates.
+
+### Calibration labels
+
+Labeled examples used to relate monitor-score patterns to observed outcomes or to fit an allocation rule. Their coverage and representativeness matter; labels available during research may not be available in deployment.
+
+### Prospective evaluation
+
+An evaluation planned before new cases are collected or observed, then applied to those later cases. It can reduce opportunities to tailor an analysis to the particular outcomes, though it does not eliminate other sources of bias.
+
+### Byte identity
+
+Exact equality of file contents at the byte level. Identical hashes are used by this utility to report matching content, while visually similar or semantically equivalent files with different bytes are not treated as duplicates.
