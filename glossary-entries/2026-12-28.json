@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-28",
+  "article": "articles/2026-12-28-when-an-audit-queue-has-blind-spots.md",
+  "terms": [
+    {
+      "term": "Audit starvation",
+      "definition": "A condition in which a limited review process gives too little attention to one or more kinds of violations. Aggregate detection can look acceptable while a specific category is rarely selected for human inspection."
+    },
+    {
+      "term": "Audit budget",
+      "definition": "The number or share of decisions that humans can inspect in a given period. Comparing policies at the same budget helps separate allocation quality from simply reviewing more cases."
+    },
+    {
+      "term": "Violation type",
+      "definition": "A labeled category describing how an action breaks an instruction or requirement. Type-specific reporting matters because aggregate recall can hide very different performance across categories."
+    },
+    {
+      "term": "Monitor score",
+      "definition": "A numeric or ordered signal produced by an automated monitor for a decision. It can help prioritize review, but it is not automatically a calibrated probability or a verified judgment."
+    },
+    {
+      "term": "Likelihood ratio",
+      "definition": "A ratio comparing how likely an observed score is under two alternative conditions, such as violation versus non-violation. Ranking by the true ratio has an aggregate optimality claim under the distribution and objective described in the paper abstract."
+    },
+    {
+      "term": "Overall recall",
+      "definition": "The share of all labeled violations that a policy catches. When violation categories are pooled, common or easy categories can dominate this rate and conceal low recall for another type."
+    },
+    {
+      "term": "Worst-type recall",
+      "definition": "The lowest recall across the violation types being evaluated. It highlights the least-served category, but should be interpreted with its sample count because rare types can yield noisy estimates."
+    },
+    {
+      "term": "Calibration labels",
+      "definition": "Labeled examples used to relate monitor-score patterns to observed outcomes or to fit an allocation rule. Their coverage and representativeness matter; labels available during research may not be available in deployment."
+    },
+    {
+      "term": "Prospective evaluation",
+      "definition": "An evaluation planned before new cases are collected or observed, then applied to those later cases. It can reduce opportunities to tailor an analysis to the particular outcomes, though it does not eliminate other sources of bias."
+    },
+    {
+      "term": "Byte identity",
+      "definition": "Exact equality of file contents at the byte level. Identical hashes are used by this utility to report matching content, while visually similar or semantically equivalent files with different bytes are not treated as duplicates."
+    }
+  ]
+}
