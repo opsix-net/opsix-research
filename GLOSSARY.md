@@ -1465,3 +1465,34 @@ An evaluation planned before new cases are collected or observed, then applied t
 ### Byte identity
 
 Exact equality of file contents at the byte level. Identical hashes are used by this utility to report matching content, while visually similar or semantically equivalent files with different bytes are not treated as duplicates.
+
+
+<!-- publication:2026-12-30 -->
+
+## 2026-12-30
+
+Source note: [2026-12-30](articles/2026-12-30-two-foci-mathematics-proof-understanding.md).
+
+### Formalization
+
+The expression of mathematical definitions, statements, and proofs in a precise formal language, often one a proof assistant can check. Formalization can make proof structure explicit and machine-verifiable, but it does not automatically supply an accessible explanation of motivation or relevance.
+
+### Proof assistant
+
+Software that checks formal mathematical arguments against specified logical rules and foundations. It can help establish that a proof is valid within its formal system; people still need to interpret the result, its assumptions, and why it matters.
+
+### Production
+
+In the paper's two-foci picture, the work of expanding mathematical knowledge, including its formalized corpus. Production concerns the creation and checking of results, but it is not the only valuable mathematical activity.
+
+### Understanding
+
+Work that helps people appropriate, reinterpret, and communicate mathematical knowledge. It may involve explanation, examples, teaching, or connections to other fields, and it is distinct from simply checking that a formal derivation is valid.
+
+### Pivot
+
+A nonzero entry selected during elimination to clear entries below it in its column. A pivot identifies a leading position in the resulting echelon process. The utility reports the column indices containing pivots, using zero-based indexing.
+
+### Dataset provenance
+
+Information about where data came from, how it was obtained or transformed, and what terms govern its use. Recording provenance and licence matters for reproducibility and responsible reuse, even when a tool only performs a calculation on the supplied values.
