@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-30",
+  "article": "articles/2026-12-30-two-foci-mathematics-proof-understanding.md",
+  "terms": [
+    {
+      "term": "Formalization",
+      "definition": "The expression of mathematical definitions, statements, and proofs in a precise formal language, often one a proof assistant can check. Formalization can make proof structure explicit and machine-verifiable, but it does not automatically supply an accessible explanation of motivation or relevance."
+    },
+    {
+      "term": "Proof assistant",
+      "definition": "Software that checks formal mathematical arguments against specified logical rules and foundations. It can help establish that a proof is valid within its formal system; people still need to interpret the result, its assumptions, and why it matters."
+    },
+    {
+      "term": "Production",
+      "definition": "In the paper's two-foci picture, the work of expanding mathematical knowledge, including its formalized corpus. Production concerns the creation and checking of results, but it is not the only valuable mathematical activity."
+    },
+    {
+      "term": "Understanding",
+      "definition": "Work that helps people appropriate, reinterpret, and communicate mathematical knowledge. It may involve explanation, examples, teaching, or connections to other fields, and it is distinct from simply checking that a formal derivation is valid."
+    },
+    {
+      "term": "Pivot",
+      "definition": "A nonzero entry selected during elimination to clear entries below it in its column. A pivot identifies a leading position in the resulting echelon process. The utility reports the column indices containing pivots, using zero-based indexing."
+    },
+    {
+      "term": "Matrix rank",
+      "definition": "The number of linearly independent rows or columns of a matrix. During elimination it equals the number of pivots. Rank describes a matrix's algebraic structure; by itself it does not establish whether the matrix is scientifically appropriate."
+    },
+    {
+      "term": "Determinant",
+      "definition": "A scalar associated with a square matrix that, among other properties, is zero exactly when the matrix is singular. In this utility it is computed exactly for square input and reported as null for rectangular input."
+    },
+    {
+      "term": "Exact rational arithmetic",
+      "definition": "Arithmetic on rational numbers represented as integer numerator and denominator values, without floating-point rounding during the calculation. Exactness applies to the values supplied to the program; it cannot undo rounding or measurement error introduced earlier."
+    },
+    {
+      "term": "Singular matrix",
+      "definition": "A square matrix that does not have an inverse. Equivalently, its determinant is zero and its rank is less than its number of columns. The utility reports singularity only for square matrices."
+    },
+    {
+      "term": "Dataset provenance",
+      "definition": "Information about where data came from, how it was obtained or transformed, and what terms govern its use. Recording provenance and licence matters for reproducibility and responsible reuse, even when a tool only performs a calculation on the supplied values."
+    }
+  ]
+}
