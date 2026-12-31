@@ -1496,3 +1496,42 @@ A nonzero entry selected during elimination to clear entries below it in its col
 ### Dataset provenance
 
 Information about where data came from, how it was obtained or transformed, and what terms govern its use. Recording provenance and licence matters for reproducibility and responsible reuse, even when a tool only performs a calculation on the supplied values.
+
+
+<!-- publication:2026-12-31 -->
+
+## 2026-12-31
+
+Source note: [2026-12-31](articles/2026-12-31-reading-3d-objects-from-scene-weights.md).
+
+### Neural radiance field (NeRF)
+
+A learned representation of a 3D scene that can generate views from different camera positions. A NeRF is a model of the scene, not merely a collection of captured images. In this paper, fitted NeRF parameters provide the input from which a separate reader predicts an object box.
+
+### Tri-MipRF
+
+The triplane-based neural scene representation studied in the paper. It stores axis-aligned feature planes, including mipmaps, with spatial structure that the authors use as input for image-based encoders. The reported results should not be assumed to transfer unchanged to other NeRF architectures.
+
+### Weight-space learning
+
+Learning a task-specific prediction from the parameters of another fitted model. Here, the reader consumes a scene representation's feature planes and predicts a 3D object box. The approach depends on the representation's structure and on training examples that connect model weights to target labels.
+
+### Feature plane
+
+A structured array of learned features associated with positions in a scene representation. The paper's reader encodes each of Tri-MipRF's three planes separately before combining their embeddings. This is more structured than treating all parameters as an arbitrary flat vector.
+
+### 3D bounding box
+
+A box in three-dimensional space used to describe an object's location and extent. Comparing predicted and reference boxes requires consistent coordinate conventions, units, and scene frames. A box prediction is not a full object shape or a complete scene reconstruction.
+
+### Intersection over union (IoU)
+
+An overlap measure computed as the intersection volume of a predicted and reference 3D box divided by the volume of their union. Values closer to one indicate greater overlap. Mean IoU and the fraction of predictions exceeding a chosen IoU threshold summarize performance in different ways.
+
+### Render-and-detect
+
+The comparison approach described in the abstract: render views from the fitted field, then run MediaPipe, the image-based 3D detector released with Objectron. Its accuracy and runtime depend on the view budget; the abstract reports results from 2 to 32 rendered views.
+
+### Query-and-detect
+
+The paper's alternative that samples field density on a dense grid and trains PointNet to localize an object from the resulting points. It is distinct from both reading the feature planes directly and detecting objects in rendered images.
