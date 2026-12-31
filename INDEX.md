@@ -39,3 +39,4 @@
 | 2026-12-02 | [Automation That Respects the Order of Work](articles/2026-12-02-automation-respects-order-of-work.md) | build systems and workflow orchestration | <!-- publication:2026-12-02 -->
 | 2026-12-28 | [When an Audit Queue Has Blind Spots](articles/2026-12-28-when-an-audit-queue-has-blind-spots.md) | asset pipelines and storage engineering | <!-- publication:2026-12-28 -->
 | 2026-12-30 | [Two Foci, One Mathematics: Building Tools for Proof and Understanding](articles/2026-12-30-two-foci-mathematics-proof-understanding.md) | scientific computing and engineering | <!-- publication:2026-12-30 -->
+| 2026-12-31 | [Reading 3D Objects from the Weights of a Scene](articles/2026-12-31-reading-3d-objects-from-scene-weights.md) | build systems and workflow orchestration | <!-- publication:2026-12-31 -->
